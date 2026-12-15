@@ -38,11 +38,11 @@
         body {
             background-color: #f4f7fa;
             color: #1a1a1a;
-            max-width: 480px; /* Mobile-first container width */
+            max-width: 480px;
             margin: 0 auto;
             box-shadow: 0 0 20px rgba(0,0,0,0.05);
             position: relative;
-            padding-bottom: 80px;
+            padding-bottom: 40px;
         }
 
         /* Header / Navbar */
@@ -108,14 +108,26 @@
             object-fit: cover;
         }
 
-        /* CTA Section (Pinkish background) */
+        /* CTA Section (Two Bubbling Border App Download Buttons) */
         .cta-section {
             background-color: #fcebed;
-            padding: 30px 20px;
-            text-align: center;
+            padding: 35px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 18px;
+        }
+
+        .middle-label {
+            font-size: 16px;
+            font-weight: 700;
+            color: #111;
+            letter-spacing: 0.4px;
+            margin: 2px 0;
         }
 
         .btn-download {
+            position: relative;
             display: inline-flex;
             align-items: center;
             justify-content: center;
@@ -125,54 +137,58 @@
             text-decoration: none;
             font-size: 16px;
             font-weight: 600;
-            padding: 14px 40px;
+            padding: 15px 30px;
             border-radius: 50px;
-            box-shadow: 0 4px 10px rgba(0, 86, 179, 0.3);
-            margin-bottom: 25px;
-            width: 80%;
-            transition: transform 0.2s;
+            border: 3px solid #66b2ff;
+            width: 85%;
+            z-index: 1;
+            animation: bubblePulse 1.6s infinite ease-in-out;
         }
 
-        .btn-download:hover {
-            transform: scale(1.02);
-        }
-
-        .phone-number {
-            font-size: 20px;
-            font-weight: 700;
-            letter-spacing: 2px;
-            color: #111;
-            margin-bottom: 20px;
-        }
-
-        .action-buttons {
-            display: flex;
-            justify-content: space-between;
-            gap: 15px;
-        }
-
-        .btn-call, .btn-whatsapp {
-            flex: 1;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-            padding: 12px 15px;
+        /* Outer Expanding Bubble Ring */
+        .btn-download::before {
+            content: '';
+            position: absolute;
+            top: -4px;
+            left: -4px;
+            right: -4px;
+            bottom: -4px;
             border-radius: 50px;
-            font-size: 15px;
-            font-weight: 600;
-            text-decoration: none;
+            border: 3px solid rgba(0, 123, 255, 0.75);
+            z-index: -1;
+            animation: bubbleRing 1.6s infinite ease-out;
         }
 
-        .btn-call {
-            background-color: #ffffff;
-            color: #007bff;
-            border: 1.5px solid #007bff;
+        .btn-download.secondary {
+            background-color: #007bff;
+            border-color: #99ccff;
+            animation-delay: 0.4s;
         }
 
-        .btn-whatsapp {
-            background-color: #1bd741;
-            color: #ffffff;
+        .btn-download.secondary::before {
+            animation-delay: 0.4s;
+        }
+
+        @keyframes bubblePulse {
+            0%, 100% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(0, 123, 255, 0.5);
+            }
+            50% {
+                transform: scale(1.04);
+                box-shadow: 0 0 16px 4px rgba(0, 123, 255, 0.45);
+            }
+        }
+
+        @keyframes bubbleRing {
+            0% {
+                transform: scale(1);
+                opacity: 0.9;
+            }
+            100% {
+                transform: scaleX(1.08) scaleY(1.28);
+                opacity: 0;
+            }
         }
 
         /* Section Headings */
@@ -235,33 +251,6 @@
             font-weight: 700;
             font-size: 14px;
         }
-
-        /* Floating Bottom Icons */
-        .floating-btn {
-            position: fixed;
-            bottom: 20px;
-            width: 50px;
-            height: 50px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #ffffff;
-            font-size: 26px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
-            text-decoration: none;
-            z-index: 999;
-        }
-
-        .float-wa {
-            left: 20px;
-            background-color: #1bd741;
-        }
-
-        .float-tg {
-            right: 20px;
-            background-color: #0088cc;
-        }
     </style>
 </head>
 <body>
@@ -280,22 +269,17 @@
         <img src="https://via.placeholder.com/440x200/0056b3/ffffff?text=TARA+567+PROMO+BANNER" alt="Tara 567 Promo Banner" class="banner-img">
     </section>
 
-    <!-- Call to Action Section -->
+    <!-- Call to Action Section (2 Bubbling Border Download Buttons) -->
     <section class="cta-section">
-        <a href="#download" class="btn-download">
-            <i class="far fa-hand-point-right"></i> Download Now
+        <a href="YOUR_APK_LINK_1" class="btn-download" data-btn="Download Now 1">
+            <i class="fas fa-download"></i> Download Now
         </a>
 
-        <div class="phone-number">+91 7688840049</div>
+        <div class="middle-label">App download Karen</div>
 
-        <div class="action-buttons">
-            <a href="tel:+917688840049" class="btn-call">
-                <i class="fas fa-phone-alt"></i> Call Now
-            </a>
-            <a href="https://wa.me/917688840049" target="_blank" class="btn-whatsapp">
-                <i class="fab fa-whatsapp"></i> Whats App
-            </a>
-        </div>
+        <a href="YOUR_APK_LINK_2" class="btn-download secondary" data-btn="Download Now 2">
+            <i class="fab fa-android"></i> Download App Now
+        </a>
     </section>
 
     <!-- Game Rates Section -->
@@ -356,27 +340,13 @@
         </div>
     </section>
 
-    <!-- Floating Action Buttons -->
-    <a href="https://wa.me/917688840049" target="_blank" class="floating-btn float-wa">
-        <i class="fab fa-whatsapp"></i>
-    </a>
-    <a href="https://t.me/" target="_blank" class="floating-btn float-tg">
-        <i class="fab fa-telegram-plane"></i>
-    </a>
-
     <!-- Pixel Button Click Events -->
     <script>
-        document.querySelector('.btn-download')?.addEventListener('click', function () {
-            if (typeof fbq === 'function') fbq('track', 'Lead', { content_name: 'Download Now' });
-        });
-
-        document.querySelector('.btn-call')?.addEventListener('click', function () {
-            if (typeof fbq === 'function') fbq('track', 'Contact', { method: 'Call' });
-        });
-
-        document.querySelectorAll('.btn-whatsapp, .float-wa').forEach(function (el) {
-            el.addEventListener('click', function () {
-                if (typeof fbq === 'function') fbq('track', 'Contact', { method: 'WhatsApp' });
+        document.querySelectorAll('.btn-download').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                if (typeof fbq === 'function') {
+                    fbq('track', 'Lead', { content_name: btn.getAttribute('data-btn') });
+                }
             });
         });
     </script>
