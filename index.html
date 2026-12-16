@@ -81,11 +81,14 @@
             filter: drop-shadow(0 4px 12px rgba(29, 140, 248, 0.25));
         }
 
+        /* Single Line Subtitle */
         .subtitle {
-            font-size: 0.95rem;
+            font-size: clamp(0.72rem, 3.4vw, 0.88rem);
             color: #d1d5db;
-            font-weight: 400;
+            font-weight: 500;
             margin-bottom: 24px;
+            white-space: nowrap;
+            width: 100%;
         }
 
         /* Profile Card */
@@ -170,35 +173,48 @@
             letter-spacing: 0.5px;
         }
 
-        /* CTA Telegram Button */
+        /* Bubbling Border Keyframes */
+        @keyframes borderBubble {
+            0% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(25, 212, 247, 0.75), 0 8px 25px rgba(56, 152, 236, 0.45);
+            }
+            50% {
+                transform: scale(1.025);
+                box-shadow: 0 0 0 11px rgba(25, 212, 247, 0), 0 12px 30px rgba(99, 91, 255, 0.65);
+            }
+            100% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(25, 212, 247, 0), 0 8px 25px rgba(56, 152, 236, 0.45);
+            }
+        }
+
+        /* CTA Telegram Button with Bubbling Border */
         .cta-btn {
+            position: relative;
             width: 100%;
             background: linear-gradient(90deg, #19d4f7 0%, #635bff 100%);
             color: #ffffff;
             text-decoration: none;
             padding: 18px 20px;
             border-radius: 18px;
+            border: 2px solid rgba(255, 255, 255, 0.65);
             display: flex;
             align-items: center;
             justify-content: center;
             gap: 12px;
-            margin-bottom: 20px;
-            box-shadow: 0 8px 25px rgba(56, 152, 236, 0.4);
-            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            margin-bottom: 22px;
+            animation: borderBubble 1.8s infinite ease-in-out;
+            transition: transform 0.2s ease;
         }
 
         .cta-btn.bottom-cta {
-            margin-top: 20px;
-            margin-bottom: 0;
-        }
-
-        .cta-btn:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 12px 30px rgba(56, 152, 236, 0.55);
+            margin-top: 22px;
+            margin-bottom: 4px;
         }
 
         .cta-btn:active {
-            transform: scale(0.98);
+            transform: scale(0.97);
         }
 
         .tg-icon-circle {
