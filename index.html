@@ -3,390 +3,370 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dr. Vikas laddha</title>
+    <title>NAWAB THE BRAND - Official Channel</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;0,900;1,800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <!-- Meta Pixel Code -->
+    <!-- ==========================================
+         META PIXEL CODE (Paste Pixel ID below later)
+         ========================================== -->
+    <!--
     <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '2917091888627429');
-    fbq('track', 'PageView');
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)}(window, document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', 'YOUR_PIXEL_ID_HERE');
+      fbq('track', 'PageView');
     </script>
-    <noscript><img height="1" width="1" style="display:none"
-    src="https://www.facebook.com/tr?id=2917091888627429&ev=PageView&noscript=1"
-    /></noscript>
-    <!-- End Meta Pixel Code -->
+    <noscript>
+      <img height="1" width="1" style="display:none"
+           src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID_HERE&ev=PageView&noscript=1"/>
+    </noscript>
+    -->
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            font-family: 'Plus Jakarta Sans', sans-serif;
         }
 
         body {
-            background-color: #050a0f;
+            font-family: 'Poppins', sans-serif;
+            background-color: #0b111a;
+            background-image: 
+                linear-gradient(to bottom, rgba(13, 21, 32, 0.88), rgba(10, 25, 22, 0.92)),
+                url('https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1000&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
             color: #ffffff;
+            min-height: 100vh;
             display: flex;
             justify-content: center;
             align-items: center;
-            min-height: 100vh;
-            padding: 16px;
-            background-image: 
-                radial-gradient(circle at 50% 0%, rgba(0, 230, 118, 0.12) 0%, transparent 50%),
-                radial-gradient(circle at 90% 90%, rgba(0, 230, 118, 0.05) 0%, transparent 40%);
+            padding: 24px 16px;
         }
 
         .container {
             width: 100%;
-            max-width: 440px;
-            background: linear-gradient(180deg, #0b141e 0%, #060c13 100%);
-            border-radius: 28px;
-            padding: 28px 20px 24px;
-            border: 1px solid rgba(255, 255, 255, 0.06);
-            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+            max-width: 420px;
             display: flex;
             flex-direction: column;
             align-items: center;
+            text-align: center;
         }
 
-        /* Live Badge */
-        .live-badge {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            background: rgba(0, 230, 118, 0.08);
-            border: 1px solid rgba(0, 230, 118, 0.25);
-            padding: 6px 16px;
-            border-radius: 50px;
-            font-size: 13px;
-            font-weight: 700;
-            color: #00e676;
-            letter-spacing: 0.5px;
+        /* Header Title */
+        .brand-title {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            font-size: 2.35rem;
+            line-height: 1.05;
+            letter-spacing: -0.5px;
+            background: linear-gradient(180deg, #1ad1ff 0%, #1d8cf8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            filter: drop-shadow(0 4px 12px rgba(29, 140, 248, 0.25));
+        }
+
+        .subtitle {
+            font-size: 0.95rem;
+            color: #d1d5db;
+            font-weight: 400;
             margin-bottom: 24px;
         }
 
-        .live-dot {
-            width: 8px;
-            height: 8px;
-            background-color: #00e676;
-            border-radius: 50%;
-            box-shadow: 0 0 10px #00e676;
-            animation: pulse 1.8s infinite;
-        }
-
-        @keyframes pulse {
-            0% { opacity: 0.4; transform: scale(0.9); }
-            50% { opacity: 1; transform: scale(1.15); }
-            100% { opacity: 0.4; transform: scale(0.9); }
-        }
-
-        /* Profile Avatar Logo */
-        .avatar-wrapper {
-            position: relative;
-            margin-bottom: 18px;
-        }
-
-        .avatar-circle {
-            width: 120px;
-            height: 120px;
-            border-radius: 50%;
-            background: #08121a;
-            border: 2px solid #00e676;
+        /* Profile Card */
+        .profile-card {
+            width: 100%;
+            background: rgba(26, 36, 51, 0.75);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 18px 20px;
             display: flex;
-            justify-content: center;
             align-items: center;
-            overflow: hidden;
-            box-shadow: 0 0 25px rgba(0, 230, 118, 0.35);
+            justify-content: space-between;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
         }
 
-        .avatar-circle img {
+        .avatar-wrapper {
+            width: 82px;
+            height: 82px;
+            border-radius: 16px;
+            padding: 2px;
+            background: linear-gradient(135deg, #00d2ff, #6a11cb);
+            flex-shrink: 0;
+        }
+
+        .avatar-wrapper img {
             width: 100%;
             height: 100%;
             object-fit: cover;
+            border-radius: 14px;
+            display: block;
+            background-color: #1e293b;
         }
 
-        /* Title */
-        .title-wrapper {
+        .profile-info {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            text-align: right;
+            gap: 10px;
+        }
+
+        .badge {
+            background: linear-gradient(90deg, #00b4db 0%, #0083b0 100%);
+            color: #ffffff;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.8px;
+            padding: 6px 14px;
+            border-radius: 50px;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            box-shadow: 0 4px 12px rgba(0, 180, 219, 0.3);
+        }
+
+        .badge svg {
+            width: 13px;
+            height: 13px;
+            fill: #ffd700;
+        }
+
+        .followers-row {
+            display: flex;
+            align-items: baseline;
+            gap: 8px;
+        }
+
+        .follower-count {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            font-size: 1.45rem;
+            color: #16e0bd;
+        }
+
+        .follower-label {
+            font-size: 0.75rem;
+            color: #9ca3af;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        /* CTA Telegram Button */
+        .cta-btn {
+            width: 100%;
+            background: linear-gradient(90deg, #19d4f7 0%, #635bff 100%);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 18px 20px;
+            border-radius: 18px;
             display: flex;
             align-items: center;
             justify-content: center;
-            margin-bottom: 12px;
-        }
-
-        .title {
-            font-size: 28px;
-            font-weight: 800;
-            text-align: center;
-            letter-spacing: 0.5px;
-            text-transform: uppercase;
-            color: #ffffff;
-        }
-
-        .tag-badge {
-            background: rgba(255, 179, 0, 0.08);
-            border: 1px solid rgba(255, 179, 0, 0.3);
-            color: #ffb300;
-            padding: 6px 14px;
-            border-radius: 50px;
-            font-size: 11px;
-            font-weight: 700;
-            letter-spacing: 0.4px;
-            text-transform: uppercase;
-            margin-bottom: 20px;
-            white-space: nowrap;
-        }
-
-        /* Stats Card */
-        .stats-card {
-            width: 100%;
-            background: rgba(255, 255, 255, 0.02);
-            border: 1px solid rgba(255, 255, 255, 0.05);
-            border-radius: 20px;
-            padding: 18px 12px;
-            display: flex;
-            justify-content: space-around;
-            align-items: center;
-            margin-bottom: 20px;
-        }
-
-        .stat-item {
-            text-align: center;
-            flex: 1;
-        }
-
-        .stat-divider {
-            width: 1px;
-            height: 36px;
-            background: rgba(255, 255, 255, 0.08);
-        }
-
-        .stat-number {
-            font-size: 20px;
-            font-weight: 800;
-            color: #00e676;
-            margin-bottom: 4px;
-        }
-
-        .stat-label {
-            font-size: 10px;
-            font-weight: 700;
-            color: #8395a7;
-            letter-spacing: 0.5px;
-            text-transform: uppercase;
-        }
-
-        /* Features Section */
-        .features-container {
-            width: 100%;
-            display: flex;
-            flex-direction: column;
             gap: 12px;
             margin-bottom: 20px;
+            box-shadow: 0 8px 25px rgba(56, 152, 236, 0.4);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
         }
 
-        .feature-card {
-            background: rgba(255, 255, 255, 0.025);
-            border: 1px solid rgba(255, 255, 255, 0.05);
-            border-radius: 16px;
-            padding: 16px;
-            display: flex;
-            align-items: center;
-            gap: 16px;
+        .cta-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 30px rgba(56, 152, 236, 0.55);
         }
 
-        .feature-icon-box {
-            width: 44px;
-            height: 44px;
-            border-radius: 12px;
-            background: rgba(0, 230, 118, 0.1);
+        .cta-btn:active {
+            transform: scale(0.98);
+        }
+
+        .tg-icon-circle {
+            width: 34px;
+            height: 34px;
+            background-color: #0b111a;
+            border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
             flex-shrink: 0;
         }
 
-        .feature-content h4 {
-            font-size: 15px;
-            font-weight: 700;
-            color: #ffffff;
-            margin-bottom: 3px;
+        .tg-icon-circle svg {
+            width: 18px;
+            height: 18px;
+            fill: #19d4f7;
+            margin-right: 2px;
         }
 
-        .feature-content p {
-            font-size: 12px;
-            color: #8395a7;
-            line-height: 1.35;
+        .cta-text {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            font-style: italic;
+            font-size: 1.15rem;
+            letter-spacing: 0.3px;
+            text-transform: uppercase;
         }
 
-        /* CTA Buttons with Bubbling Border Effect */
-        .cta-btn {
+        /* Feature Cards */
+        .features-list {
             width: 100%;
-            background: #00e676;
-            color: #ffffff;
-            font-size: 17px;
-            font-weight: 800;
-            padding: 18px 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .feature-card {
+            width: 100%;
+            background: rgba(19, 36, 48, 0.78);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
             border-radius: 18px;
-            border: none;
-            cursor: pointer;
+            padding: 16px 18px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            text-align: left;
+            transition: background 0.2s ease;
+        }
+
+        .feature-card:hover {
+            background: rgba(25, 46, 61, 0.88);
+        }
+
+        .feature-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 14px;
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 10px;
-            text-decoration: none;
-            letter-spacing: 0.5px;
-            margin-bottom: 18px;
-            
-            /* Bubbling / Pulsing Animation */
-            animation: bubblingBorder 2s infinite ease-in-out;
-            transition: transform 0.2s;
+            flex-shrink: 0;
         }
 
-        @keyframes bubblingBorder {
-            0% {
-                box-shadow: 0 0 0 0 rgba(0, 230, 118, 0.7), 0 8px 25px rgba(0, 230, 118, 0.35);
-            }
-            50% {
-                box-shadow: 0 0 0 12px rgba(0, 230, 118, 0), 0 12px 30px rgba(0, 230, 118, 0.6);
-            }
-            100% {
-                box-shadow: 0 0 0 0 rgba(0, 230, 118, 0), 0 8px 25px rgba(0, 230, 118, 0.35);
-            }
+        .icon-cyan {
+            background: linear-gradient(135deg, #00d2ff 0%, #0072ff 100%);
         }
 
-        .cta-btn:hover {
-            transform: translateY(-2px);
+        .icon-blue {
+            background: linear-gradient(135deg, #2193b0 0%, #1d63dc 100%);
         }
 
-        .footer-note {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 6px;
-            font-size: 12px;
+        .icon-purple {
+            background: linear-gradient(135deg, #4776e6 0%, #8e54e9 100%);
+        }
+
+        .feature-icon svg {
+            width: 24px;
+            height: 24px;
+            stroke: #0b111a;
+            stroke-width: 2.3;
+            fill: none;
+        }
+
+        .feature-text h3 {
+            font-size: 1rem;
             font-weight: 600;
-            color: #617385;
-            text-align: center;
+            color: #ffffff;
+            margin-bottom: 2px;
+        }
+
+        .feature-text p {
+            font-size: 0.82rem;
+            color: #9ca3af;
+            font-weight: 400;
         }
     </style>
 </head>
 <body>
 
     <div class="container">
-        <!-- Live Status Badge -->
-        <div class="live-badge">
-            <span class="live-dot"></span>
-            <span>LIVE • 4,920+ ONLINE NOW</span>
-        </div>
+        <!-- Main Header -->
+        <h1 class="brand-title">NAWAB THE<br>BRAND</h1>
+        <p class="subtitle">Premium Cricket Analysis &amp; Predictions</p>
 
-        <!-- Profile Avatar / DP Image -->
-        <div class="avatar-wrapper">
-            <div class="avatar-circle">
-                <img src="IMG-20260713-WA0000.jpg" alt="Dr. Vikas laddha DP">
+        <!-- Profile Summary Card -->
+        <div class="profile-card">
+            <div class="avatar-wrapper">
+                <img src="IMG_20260715_205338_752.jpg" alt="Nawab Profile">
+            </div>
+            <div class="profile-info">
+                <div class="badge">
+                    <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    OFFICIAL CHANNEL
+                </div>
+                <div class="followers-row">
+                    <span class="follower-count">100k+</span>
+                    <span class="follower-label">FOLLOWERS</span>
+                </div>
             </div>
         </div>
 
-        <!-- Main Heading -->
-        <div class="title-wrapper">
-            <h1 class="title">Dr. Vikas laddha</h1>
-        </div>
-
-        <!-- Specialty Tag -->
-        <div class="tag-badge">
-            India's No.1 Stock Market Channel
-        </div>
-
-        <!-- Key Statistics Card -->
-        <div class="stats-card">
-            <div class="stat-item">
-                <div class="stat-number">50K+</div>
-                <div class="stat-label">Members</div>
+        <!-- Telegram CTA Button -->
+        <a href="https://t.me/+JlCKEm_37atmZDVl" target="_blank" rel="noopener noreferrer" class="cta-btn" onclick="if(window.fbq){fbq('track','Lead');}">
+            <div class="tg-icon-circle">
+                <svg viewBox="0 0 24 24">
+                    <path d="M21.9 3.6c-.3-.3-.8-.4-1.2-.2L2.4 10.6c-.5.2-.8.6-.8 1.1 0 .5.3.9.8 1.1l4.7 1.6 1.8 5.6c.1.4.5.7.9.8h.2c.4 0 .7-.2.9-.5l2.7-3.4 4.9 3.6c.2.2.5.3.8.3.2 0 .4 0 .6-.1.4-.2.7-.6.8-1l2.5-15c.1-.5-.1-.9-.3-1.2zM9.8 14.3l8.5-7.4-6.7 8.4-.4 3.4-1.4-4.4z"/>
+                </svg>
             </div>
-            <div class="stat-divider"></div>
-            <div class="stat-item">
-                <div class="stat-number">10+Yrs</div>
-                <div class="stat-label">Experience</div>
-            </div>
-            <div class="stat-divider"></div>
-            <div class="stat-item">
-                <div class="stat-number">99.6%</div>
-                <div class="stat-label">Accuracy</div>
-            </div>
-        </div>
-
-        <!-- Top Telegram Button -->
-        <a href="https://t.me/+qEokwh0D-WlkNzJl" class="cta-btn" target="_blank">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="#ffffff" stroke="none">
-                <path d="M12 0C5.37 0 0 5.37 0 12c0 6.63 5.37 12 12 12s12-5.37 12-12C24 5.37 18.63 0 12 0zm5.89 8.22l-2.02 9.53c-.15.68-.56.84-1.13.53l-3.11-2.29-1.5 1.44c-.17.17-.31.31-.63.31l.22-3.17 5.77-5.21c.25-.22-.05-.35-.39-.13l-7.14 4.5-3.08-.96c-.67-.21-.68-.67.14-.99l12.03-4.64c.56-.2 1.05.14.84.88z"/>
-            </svg>
-            JOIN TELEGRAM NOW
+            <span class="cta-text">JOIN TELEGRAM NOW</span>
         </a>
 
-        <!-- Feature List -->
-        <div class="features-container">
-            <!-- Feature 1 -->
+        <!-- Feature Cards -->
+        <div class="features-list">
+            <!-- Card 1 -->
             <div class="feature-card">
-                <div class="feature-icon-box">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00e676" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                        <polyline points="20 6 9 17 4 12"></polyline>
+                <div class="feature-icon icon-cyan">
+                    <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="9"></circle>
+                        <polyline points="9 12 11 14 15 10"></polyline>
                     </svg>
                 </div>
-                <div class="feature-content">
-                    <h4>Daily Nifty & BankNifty Levels</h4>
-                    <p>High precision market analysis & calls</p>
+                <div class="feature-text">
+                    <h3>Expert Analysis</h3>
+                    <p>Professional cricket insights</p>
                 </div>
             </div>
 
-            <!-- Feature 2 -->
+            <!-- Card 2 -->
             <div class="feature-card">
-                <div class="feature-icon-box">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00e676" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                        <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
-                        <polyline points="17 6 23 6 23 12"></polyline>
+                <div class="feature-icon icon-blue">
+                    <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
                     </svg>
                 </div>
-                <div class="feature-content">
-                    <h4>High Accuracy Signals</h4>
-                    <p>Live Entry & Exit Updates</p>
+                <div class="feature-text">
+                    <h3>Live Match Updates</h3>
+                    <p>Real-time coverage &amp; scores</p>
                 </div>
             </div>
 
-            <!-- Feature 3 -->
+            <!-- Card 3 -->
             <div class="feature-card">
-                <div class="feature-icon-box">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00e676" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <div class="feature-icon icon-purple">
+                    <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="9" cy="7" r="4"></circle>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
                     </svg>
                 </div>
-                <div class="feature-content">
-                    <h4>10+Years of Market Experience</h4>
-                    <p>Proven market expertise & guidance</p>
+                <div class="feature-text">
+                    <h3>Active Community</h3>
+                    <p>Connect with cricket fans</p>
                 </div>
             </div>
-        </div>
-
-        <!-- Bottom Telegram Button -->
-        <a href="https://t.me/+qEokwh0D-WlkNzJl" class="cta-btn" target="_blank">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="#ffffff" stroke="none">
-                <path d="M12 0C5.37 0 0 5.37 0 12c0 6.63 5.37 12 12 12s12-5.37 12-12C24 5.37 18.63 0 12 0zm5.89 8.22l-2.02 9.53c-.15.68-.56.84-1.13.53l-3.11-2.29-1.5 1.44c-.17.17-.31.31-.63.31l.22-3.17 5.77-5.21c.25-.22-.05-.35-.39-.13l-7.14 4.5-3.08-.96c-.67-.21-.68-.67.14-.99l12.03-4.64c.56-.2 1.05.14.84.88z"/>
-            </svg>
-            JOIN TELEGRAM NOW
-        </a>
-
-        <!-- Footer Note -->
-        <div class="footer-note">
-            <span>✅ Verified Channel • Free Forever • No Spam</span>
         </div>
     </div>
 
