@@ -3,7 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BAAZIGAR VIP MATKA - Official Channel</title>
+    <title>TAQDEER KA BADSHAH - Official Channel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;0,900;1,800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- Meta Pixel Code -->
@@ -21,25 +23,20 @@
     </script>
     <noscript><img height="1" width="1" style="display:none"
     src="https://www.facebook.com/tr?id=1709595544195539&ev=PageView&noscript=1"
-    /></noscript>
+    alt=""></noscript>
     <!-- End Meta Pixel Code -->
 
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
 
         body {
             font-family: 'Poppins', sans-serif;
             background-color: #0b111a;
-            background-image: 
+            background-image:
                 linear-gradient(to bottom, rgba(13, 21, 32, 0.88), rgba(10, 25, 22, 0.92)),
                 url('https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1000&q=80');
             background-size: cover;
             background-position: center;
-            background-attachment: fixed;
             color: #ffffff;
             min-height: 100vh;
             display: flex;
@@ -58,15 +55,15 @@
             border: 2px solid rgba(25, 212, 247, 0.55);
             border-radius: 26px;
             padding: 24px 16px;
-            background: rgba(11, 17, 26, 0.55);
+            background: rgba(11, 17, 26, 0.72);
+            backdrop-filter: blur(8px);
             box-shadow: 0 0 28px rgba(25, 212, 247, 0.16), inset 0 0 18px rgba(99, 91, 255, 0.08);
         }
 
-        /* Header Title */
         .brand-title {
             font-family: 'Montserrat', sans-serif;
             font-weight: 900;
-            font-size: 2.35rem;
+            font-size: clamp(1.95rem, 8vw, 2.35rem);
             line-height: 1.05;
             letter-spacing: -0.5px;
             background: linear-gradient(180deg, #1ad1ff 0%, #1d8cf8 100%);
@@ -77,22 +74,18 @@
             filter: drop-shadow(0 4px 12px rgba(29, 140, 248, 0.25));
         }
 
-        /* Single Line Subtitle */
         .subtitle {
-            font-size: clamp(0.72rem, 3.4vw, 0.88rem);
+            font-size: clamp(0.74rem, 3.4vw, 0.88rem);
             color: #d1d5db;
             font-weight: 500;
             margin-bottom: 24px;
-            white-space: nowrap;
             width: 100%;
         }
 
-        /* Profile Card */
         .profile-card {
             width: 100%;
             background: rgba(26, 36, 51, 0.75);
             backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
             border: 1px solid rgba(255, 255, 255, 0.1);
             border-radius: 20px;
             padding: 18px 20px;
@@ -140,54 +133,21 @@
             display: inline-flex;
             align-items: center;
             gap: 6px;
-            box-shadow: 0 4px 12px rgba(0, 180, 219, 0.3);
         }
 
-        .badge svg {
-            width: 13px;
-            height: 13px;
-            fill: #ffd700;
-        }
+        .badge svg { width: 13px; height: 13px; fill: #ffd700; }
 
-        .followers-row {
-            display: flex;
-            align-items: baseline;
-            gap: 8px;
-        }
+        .followers-row { display: flex; align-items: baseline; gap: 8px; }
+        .follower-count { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 1.45rem; color: #16e0bd; }
+        .follower-label { font-size: 0.75rem; color: #9ca3af; font-weight: 600; letter-spacing: 0.5px; }
 
-        .follower-count {
-            font-family: 'Montserrat', sans-serif;
-            font-weight: 900;
-            font-size: 1.45rem;
-            color: #16e0bd;
-        }
-
-        .follower-label {
-            font-size: 0.75rem;
-            color: #9ca3af;
-            font-weight: 600;
-            letter-spacing: 0.5px;
-        }
-
-        /* Bubbling Border Keyframes */
         @keyframes borderBubble {
-            0% {
-                transform: scale(1);
-                box-shadow: 0 0 0 0 rgba(25, 212, 247, 0.75), 0 8px 25px rgba(56, 152, 236, 0.45);
-            }
-            50% {
-                transform: scale(1.025);
-                box-shadow: 0 0 0 11px rgba(25, 212, 247, 0), 0 12px 30px rgba(99, 91, 255, 0.65);
-            }
-            100% {
-                transform: scale(1);
-                box-shadow: 0 0 0 0 rgba(25, 212, 247, 0), 0 8px 25px rgba(56, 152, 236, 0.45);
-            }
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(25, 212, 247, 0.75), 0 8px 25px rgba(56, 152, 236, 0.45); }
+            50% { transform: scale(1.025); box-shadow: 0 0 0 11px rgba(25, 212, 247, 0), 0 12px 30px rgba(99, 91, 255, 0.65); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(25, 212, 247, 0), 0 8px 25px rgba(56, 152, 236, 0.45); }
         }
 
-        /* CTA Telegram Button with Bubbling Border */
         .cta-btn {
-            position: relative;
             width: 100%;
             background: linear-gradient(90deg, #19d4f7 0%, #635bff 100%);
             color: #ffffff;
@@ -201,206 +161,19 @@
             gap: 12px;
             margin-bottom: 22px;
             animation: borderBubble 1.8s infinite ease-in-out;
-            transition: transform 0.2s ease;
         }
 
-        .cta-btn.bottom-cta {
-            margin-top: 22px;
-            margin-bottom: 4px;
-        }
+        .cta-btn.bottom-cta { margin-top: 22px; margin-bottom: 4px; }
+        .cta-btn:active { transform: scale(0.97); }
 
-        .cta-btn:active {
-            transform: scale(0.97);
+        @media (prefers-reduced-motion: reduce) {
+            .cta-btn { animation: none; }
         }
 
         .tg-icon-circle {
-            width: 34px;
-            height: 34px;
-            background-color: #0b111a;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
+            width: 34px; height: 34px; background-color: #0b111a; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center; flex-shrink: 0;
         }
-
-        .tg-icon-circle svg {
-            width: 18px;
-            height: 18px;
-            fill: #19d4f7;
-            margin-right: 2px;
-        }
-
-        .cta-text {
-            font-family: 'Montserrat', sans-serif;
-            font-weight: 900;
-            font-style: italic;
-            font-size: 1.15rem;
-            letter-spacing: 0.3px;
-            text-transform: uppercase;
-        }
-
-        /* Feature Cards */
-        .features-list {
-            width: 100%;
-            display: flex;
-            flex-direction: column;
-            gap: 14px;
-        }
-
-        .feature-card {
-            width: 100%;
-            background: rgba(19, 36, 48, 0.78);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            border-radius: 18px;
-            padding: 16px 18px;
-            display: flex;
-            align-items: center;
-            gap: 16px;
-            text-align: left;
-            transition: background 0.2s ease;
-        }
-
-        .feature-card:hover {
-            background: rgba(25, 46, 61, 0.88);
-        }
-
-        .feature-icon {
-            width: 48px;
-            height: 48px;
-            border-radius: 14px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
-        }
-
-        .icon-cyan {
-            background: linear-gradient(135deg, #00d2ff 0%, #0072ff 100%);
-        }
-
-        .icon-blue {
-            background: linear-gradient(135deg, #2193b0 0%, #1d63dc 100%);
-        }
-
-        .icon-purple {
-            background: linear-gradient(135deg, #4776e6 0%, #8e54e9 100%);
-        }
-
-        .feature-icon svg {
-            width: 24px;
-            height: 24px;
-            stroke: #0b111a;
-            stroke-width: 2.3;
-            fill: none;
-        }
-
-        .feature-text h3 {
-            font-size: 1rem;
-            font-weight: 600;
-            color: #ffffff;
-            margin-bottom: 2px;
-        }
-
-        .feature-text p {
-            font-size: 0.82rem;
-            color: #9ca3af;
-            font-weight: 400;
-        }
-    </style>
-</head>
-<body>
-
-    <div class="container">
-        <!-- Main Header -->
-        <h1 class="brand-title">BAAZIGAR VIP<br>MATKA</h1>
-        <p class="subtitle">Time se pahle telegram channel mein free game</p>
-
-        <!-- Profile Summary Card -->
-        <div class="profile-card">
-            <div class="avatar-wrapper">
-                <img src="IMG_20260715_205338_752.jpg" alt="Baazigar VIP Matka Profile">
-            </div>
-            <div class="profile-info">
-                <div class="badge">
-                    <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                    OFFICIAL CHANNEL
-                </div>
-                <div class="followers-row">
-                    <span class="follower-count">30k+</span>
-                    <span class="follower-label">FOLLOWERS</span>
-                </div>
-            </div>
-        </div>
-
-        <!-- Top Telegram CTA Button -->
-        <a href="https://t.me/+JlCKEm_37atmZDVl" target="_blank" rel="noopener noreferrer" class="cta-btn" onclick="if(window.fbq){fbq('track','Lead');}">
-            <div class="tg-icon-circle">
-                <svg viewBox="0 0 24 24">
-                    <path d="M21.9 3.6c-.3-.3-.8-.4-1.2-.2L2.4 10.6c-.5.2-.8.6-.8 1.1 0 .5.3.9.8 1.1l4.7 1.6 1.8 5.6c.1.4.5.7.9.8h.2c.4 0 .7-.2.9-.5l2.7-3.4 4.9 3.6c.2.2.5.3.8.3.2 0 .4 0 .6-.1.4-.2.7-.6.8-1l2.5-15c.1-.5-.1-.9-.3-1.2zM9.8 14.3l8.5-7.4-6.7 8.4-.4 3.4-1.4-4.4z"/>
-                </svg>
-            </div>
-            <span class="cta-text">JOIN TELEGRAM NOW</span>
-        </a>
-
-        <!-- Feature Cards -->
-        <div class="features-list">
-            <!-- Card 1 -->
-            <div class="feature-card">
-                <div class="feature-icon icon-cyan">
-                    <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
-                        <circle cx="12" cy="12" r="9"></circle>
-                        <polyline points="9 12 11 14 15 10"></polyline>
-                    </svg>
-                </div>
-                <div class="feature-text">
-                    <h3>KALYAN MATKA</h3>
-                    <p>1 open 2 JODI 2 PANEL</p>
-                </div>
-            </div>
-
-            <!-- Card 2 -->
-            <div class="feature-card">
-                <div class="feature-icon icon-blue">
-                    <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
-                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
-                    </svg>
-                </div>
-                <div class="feature-text">
-                    <h3>SHRIDEVI MATKA</h3>
-                    <p>1001 % confirm game</p>
-                </div>
-            </div>
-
-            <!-- Card 3 -->
-            <div class="feature-card">
-                <div class="feature-icon icon-purple">
-                    <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-                        <circle cx="9" cy="7" r="4"></circle>
-                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
-                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-                    </svg>
-                </div>
-                <div class="feature-text">
-                    <h3>TIME BAZAR MATKA</h3>
-                    <p>Jodi panel ki guarantee Di jayegi</p>
-                </div>
-            </div>
-        </div>
-
-        <!-- Bottom Same-to-Same Telegram CTA Button -->
-        <a href="https://t.me/+JlCKEm_37atmZDVl" target="_blank" rel="noopener noreferrer" class="cta-btn bottom-cta" onclick="if(window.fbq){fbq('track','Lead');}">
-            <div class="tg-icon-circle">
-                <svg viewBox="0 0 24 24">
-                    <path d="M21.9 3.6c-.3-.3-.8-.4-1.2-.2L2.4 10.6c-.5.2-.8.6-.8 1.1 0 .5.3.9.8 1.1l4.7 1.6 1.8 5.6c.1.4.5.7.9.8h.2c.4 0 .7-.2.9-.5l2.7-3.4 4.9 3.6c.2.2.5.3.8.3.2 0 .4 0 .6-.1.4-.2.7-.6.8-1l2.5-15c.1-.5-.1-.9-.3-1.2zM9.8 14.3l8.5-7.4-6.7 8.4-.4 3.4-1.4-4.4z"/>
-                </svg>
-            </div>
-            <span class="cta-text">JOIN TELEGRAM NOW</span>
-        </a>
-    </div>
-
-</body>
-</html>
+        .tg-icon-circle svg { width: 18px; height: 18px; fill: #19d4f7; margin-right: 2px; }
+        .cta-
+        
