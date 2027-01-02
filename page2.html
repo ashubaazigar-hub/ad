@@ -1,264 +1,296 @@
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Playboy Job Service</title>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&family=Poppins:wght@500;700;800&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>तकदीर का बादशाह - Kalyan Matka Channel</title>
 
-    <!-- Meta Pixel Code (Baad me YOUR_PIXEL_ID ki jagah apna ID dalein) -->
-    <!--
-    <script>
-      !function(f,b,e,v,n,t,s)
-      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-      n.queue=[];t=b.createElement(e);t.async=!0;
-      t.src=v;s=b.getElementsByTagName(e)[0];
-      s.parentNode.insertBefore(t,s)}(window, document,'script',
-      'https://connect.facebook.net/en_US/fbevents.js');
-      fbq('init', 'YOUR_PIXEL_ID');
-      fbq('track', 'PageView');
-    </script>
-    -->
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '4454054688240462');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=4454054688240462&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, "Noto Sans Devanagari", sans-serif;
+    }
 
-        body {
-            font-family: 'Noto Sans Devanagari', 'Poppins', sans-serif;
-            background: #0d0d0d;
-            color: #ffffff;
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            padding: 16px;
-        }
+    body {
+      background-color: #f4f7f9;
+      display: flex;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 20px 14px;
+      color: #1a1a1a;
+    }
 
-        .card {
-            width: 100%;
-            max-width: 420px;
-            background: #161616;
-            border: 1px solid rgba(255, 215, 0, 0.4);
-            border-radius: 20px;
-            padding: 28px 22px;
-            text-align: center;
-            box-shadow: 0 10px 35px rgba(0, 0, 0, 0.6);
-        }
+    .container {
+      width: 100%;
+      max-width: 440px;
+      text-align: center;
+    }
 
-        .title {
-            font-family: 'Poppins', sans-serif;
-            font-size: 1.9rem;
-            font-weight: 800;
-            color: #ffd700;
-            line-height: 1.2;
-        }
+    /* Live Status Pill */
+    .live-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: #e6f7ed;
+      color: #169c49;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 7px 16px;
+      border-radius: 50px;
+      margin-bottom: 22px;
+    }
 
-        .tagline {
-            font-family: 'Poppins', sans-serif;
-            font-size: 0.9rem;
-            color: #cfcfcf;
-            font-style: italic;
-            margin-top: 4px;
-        }
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      background-color: #169c49;
+      border-radius: 50%;
+      animation: pulse 1.5s infinite;
+    }
 
-        .subtitle {
-            margin-top: 16px;
-            font-size: 1.05rem;
-            font-weight: 700;
-            color: #111;
-            background: #ffd700;
-            display: inline-block;
-            padding: 6px 16px;
-            border-radius: 50px;
-        }
+    @keyframes pulse {
+      0% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(1.2); }
+      100% { opacity: 1; transform: scale(1); }
+    }
 
-        .desc {
-            margin-top: 16px;
-            font-size: 0.95rem;
-            line-height: 1.6;
-            color: #e2e2e2;
-        }
+    /* Profile Avatar */
+    .profile-pic {
+      width: 115px;
+      height: 115px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #ffffff;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+      margin-bottom: 14px;
+      background-color: #222;
+    }
 
-        /* Features List */
-        .features {
-            list-style: none;
-            text-align: left;
-            margin: 22px 0;
-            padding: 16px;
-            background: rgba(255, 255, 255, 0.04);
-            border-radius: 14px;
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-        }
+    /* Title & Subtitle */
+    h1 {
+      font-size: 24px;
+      font-weight: 900;
+      letter-spacing: 0.3px;
+      color: #111827;
+      line-height: 1.25;
+      margin-bottom: 6px;
+    }
 
-        .features li {
-            font-size: 0.95rem;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            color: #f5f5f5;
-        }
+    .subtitle {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: #0265dc;
+      margin-bottom: 20px;
+    }
 
-        .check {
-            width: 20px;
-            height: 20px;
-            background: #ffd700;
-            color: #000;
-            border-radius: 50%;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 0.75rem;
-            font-weight: 800;
-            flex-shrink: 0;
-        }
+    /* Primary CTA Button (Button Colour Border Bubbling) */
+    .cta-btn {
+      position: relative;
+      display: block;
+      width: 100%;
+      background: linear-gradient(135deg, #0066da, #0052b3);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 17.5px;
+      font-weight: 700;
+      padding: 17px 22px;
+      border-radius: 14px;
+      border: 2px solid #0066da;
+      box-shadow: 0 4px 14px rgba(0, 102, 218, 0.3);
+      transition: transform 0.15s ease;
+      animation: borderBubble 1.8s infinite ease-in-out;
+      margin-bottom: 22px;
+    }
 
-        /* Single Telegram Button with Bubbling Effect */
-        .cta-area {
-            position: relative;
-            padding: 18px 0;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            overflow: hidden;
-        }
+    @keyframes borderBubble {
+      0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(0, 102, 218, 0.65), 0 4px 14px rgba(0, 102, 218, 0.3);
+        border-color: #0066da;
+      }
+      50% {
+        transform: scale(1.02);
+        box-shadow: 0 0 0 9px rgba(0, 102, 218, 0), 0 6px 20px rgba(0, 102, 218, 0.45);
+        border-color: #0052b3;
+      }
+      100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(0, 102, 218, 0), 0 4px 14px rgba(0, 102, 218, 0.3);
+        border-color: #0066da;
+      }
+    }
 
-        .tg-btn {
-            position: relative;
-            z-index: 2;
-            width: 100%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            background: linear-gradient(90deg, #0088cc, #00aaff);
-            color: #fff;
-            text-decoration: none;
-            font-family: 'Poppins', sans-serif;
-            font-size: 1.1rem;
-            font-weight: 700;
-            padding: 15px 20px;
-            border-radius: 50px;
-            border: 2px solid #ffffff;
-            box-shadow: 0 0 18px rgba(0, 170, 255, 0.65);
-            transition: transform 0.2s ease;
-        }
+    .cta-btn:active {
+      transform: scale(0.97);
+    }
 
-        .tg-btn:hover {
-            transform: scale(1.02);
-        }
+    .cta-btn:focus-visible {
+      outline: 3px solid #93c5fd;
+      outline-offset: 2px;
+    }
 
-        .tg-btn::before,
-        .tg-btn::after {
-            content: '';
-            position: absolute;
-            inset: -3px;
-            border-radius: 50px;
-            border: 2px solid #00aaff;
-            opacity: 0;
-            z-index: -1;
-            animation: ripple 2s infinite ease-out;
-        }
+    @media (prefers-reduced-motion: reduce) {
+      .live-dot, .cta-btn { animation: none; }
+    }
 
-        .tg-btn::after {
-            animation-delay: 1s;
-        }
+    /* Stats Grid */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin: 0 0 22px;
+    }
 
-        @keyframes ripple {
-            0% { transform: scale(1); opacity: 0.8; }
-            100% { transform: scale(1.12, 1.38); opacity: 0; }
-        }
+    .stat-card {
+      background-color: #ffffff;
+      padding: 14px 8px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    }
 
-        .bubble {
-            position: absolute;
-            bottom: 4px;
-            border-radius: 50%;
-            background: radial-gradient(circle at 30% 30%, #ffffff, #00aaff 65%, transparent);
-            opacity: 0;
-            pointer-events: none;
-            z-index: 1;
-            animation: rise linear infinite;
-        }
+    .stat-value {
+      font-size: 19px;
+      font-weight: 800;
+      color: #0066da;
+      margin-bottom: 3px;
+    }
 
-        .bubble:nth-child(1) { width: 10px; height: 10px; left: 12%; animation-duration: 2.6s; }
-        .bubble:nth-child(2) { width: 14px; height: 14px; left: 28%; animation-duration: 3.1s; animation-delay: 0.5s; }
-        .bubble:nth-child(3) { width: 9px;  height: 9px;  left: 48%; animation-duration: 2.4s; animation-delay: 1.1s; }
-        .bubble:nth-child(4) { width: 13px; height: 13px; left: 68%; animation-duration: 2.9s; animation-delay: 0.3s; }
-        .bubble:nth-child(5) { width: 11px; height: 11px; left: 86%; animation-duration: 2.7s; animation-delay: 1.4s; }
+    .stat-label {
+      font-size: 12px;
+      color: #6b7280;
+      font-weight: 500;
+    }
 
-        @keyframes rise {
-            0% { transform: translateY(0) scale(0.5); opacity: 0; }
-            30% { opacity: 0.85; }
-            100% { transform: translateY(-75px) scale(1.1); opacity: 0; }
-        }
+    /* Limited Access Pill */
+    .limited-badge {
+      display: block;
+      background-color: #fdf2e6;
+      color: #d97706;
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 10px 16px;
+      border-radius: 50px;
+      margin-bottom: 18px;
+    }
 
-        .tg-btn svg {
-            width: 24px;
-            height: 24px;
-            fill: #ffffff;
-        }
+    /* Feature List */
+    .features {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
 
-        /* Simple Note */
-        .footer-note {
-            margin-top: 12px;
-            font-size: 0.85rem;
-            color: #bdbdbd;
-            line-height: 1.5;
-        }
+    .feature-item {
+      background-color: #ffffff;
+      padding: 14px 16px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 14px;
+      font-weight: 500;
+      color: #1f2937;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+      text-align: left;
+    }
 
-        .footer-note strong {
-            color: #ffd700;
-        }
-    </style>
+    .feature-icon {
+      font-size: 18px;
+    }
+  </style>
 </head>
 <body>
 
-    <div class="card">
-        <div class="title">Playboy Job Service</div>
-        <div class="tagline">Dream Big... Earn Big...</div>
-
-        <div class="subtitle">सभी के लिए बेहतरीन जॉब सर्विस</div>
-
-        <p class="desc">
-            लेटेस्ट जॉब अपडेट, बेस्ट इनकम और पक्की जानकारी के लिए आज ही हमारा Telegram चैनल जॉइन करें।
-        </p>
-
-        <ul class="features">
-            <li><span class="check">✓</span> सभी प्रकार की जॉब जानकारी</li>
-            <li><span class="check">✓</span> घर बैठे कमाई के मौके</li>
-            <li><span class="check">✓</span> ऑनलाइन और ऑफलाइन जॉब</li>
-            <li><span class="check">✓</span> सही और भरोसेमंद जानकारी</li>
-            <li><span class="check">✓</span> बिल्कुल फ्री में अपडेट</li>
-        </ul>
-
-        <!-- Sirf Ek Button with Bubbling -->
-        <div class="cta-area">
-            <span class="bubble"></span>
-            <span class="bubble"></span>
-            <span class="bubble"></span>
-            <span class="bubble"></span>
-            <span class="bubble"></span>
-
-            <a href="https://t.me/+0xQ2LMo4Wwk2ZTI9" target="_blank" class="tg-btn">
-                <svg viewBox="0 0 24 24">
-                    <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/>
-                </svg>
-                JOIN TELEGRAM CHANNEL
-            </a>
-        </div>
-
-        <p class="footer-note">
-            बटन पर क्लिक करें या Telegram पर सर्च करें:<br>
-            <strong>Playboy Job Service</strong>
-        </p>
+  <div class="container">
+    <!-- Live Members Badge -->
+    <div class="live-badge">
+      <span class="live-dot"></span>
+      <span id="live-count">5,947</span> Online members ⭐
     </div>
+
+    <!-- Profile Picture -->
+    <div>
+      <img src="IMG-20270102-WA0083.jpg" alt="तकदीर का बादशाह" class="profile-pic" onerror="this.parentElement.style.display='none';" />
+    </div>
+
+    <!-- Name & Tagline -->
+    <h1><strong>तकदीर का बादशाह</strong></h1>
+    <p class="subtitle">🏆 India's No.1 Kalyan Matka Channel</p>
+
+    <!-- 3 Column Stats -->
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-value">50K+</div>
+        <div class="stat-label">Members</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value">10+</div>
+        <div class="stat-label">Years</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value">98%</div>
+        <div class="stat-label">Accuracy</div>
+      </div>
+    </div>
+
+    <!-- Telegram Button -->
+    <a href="https://t.me/+hgY1vM-GVWgzZTk1" target="_blank" rel="noopener noreferrer" class="cta-btn" onclick="if(typeof fbq === 'function'){ fbq('track', 'Lead'); }">
+      Join Free Telegram Channel &rarr;
+    </a>
+
+    <!-- Limited Access Banner -->
+    <div class="limited-badge">
+      🔥 Click button join telegram channel
+    </div>
+
+    <!-- Feature Cards -->
+    <div class="features">
+      <div class="feature-item">
+        <span class="feature-icon">📊</span>
+        <span>Accurate prediction Kalyan satka Matka</span>
+      </div>
+      <div class="feature-item">
+        <span class="feature-icon">🧾</span>
+        <span>1 open 2 Jodi 2 panel fix update</span>
+      </div>
+      <div class="feature-item">
+        <span class="feature-icon">💯</span>
+        <span>Sridevi - time bajar - Kalyan day - Milan night</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Live Member Count Animation -->
+  <script>
+    const countEl = document.getElementById('live-count');
+    let count = 5947;
+    setInterval(() => {
+      const change = Math.floor(Math.random() * 7) - 3;
+      count = Math.max(1200, count + change);
+      countEl.textContent = count.toLocaleString();
+    }, 3000);
+  </script>
 
 </body>
 </html>
